@@ -131,7 +131,6 @@ body {
   color: #777;
 }
 
-/* Add Task Button */
 
 .add-task-button {
   border: none;
@@ -398,7 +397,7 @@ body {
   color: white;
   border-color: #222;
 }
-/* ================= TASK FORM ================= */
+
 
 .task-form-overlay {
   position: fixed;
@@ -515,7 +514,6 @@ body {
   background: #222;
   color: white;
 }
-/* ================= TASK DETAILS ================= */
 
 .task-details-overlay {
   position: fixed;
@@ -611,7 +609,6 @@ body {
 
   line-height: 1.6;
 }
-/* ================= CALENDAR ================= */
 
 .calendar-page {
   width: 100%;
@@ -736,7 +733,7 @@ body {
 .calendar-task:hover {
   opacity: 0.8;
 }
-/* ================= NOTES ================= */
+
 
 .notes-list {
   display: grid;
@@ -769,7 +766,7 @@ body {
   font-size: 14px;
   line-height: 1.6;
 }
-/* ================= PEOPLE ================= */
+
 
 .people-list {
   display: grid;
@@ -830,7 +827,6 @@ body {
   font-size: 12px;
   color: #555;
 }
-/* ================= SETTINGS ================= */
 
 .settings-list {
   display: flex;
@@ -875,7 +871,7 @@ body {
 .settings-action:hover {
   background: #f1f1f3;
 }
-/* ================= DASHBOARD ================= */
+
 
 .dashboard-header {
   display: flex;
@@ -1093,7 +1089,7 @@ body {
   color: #888;
   font-size: 13px;
 }
-/* ================= NOTIFICATIONS ================= */
+
 
 .notification-wrapper {
   position: relative;
@@ -1154,7 +1150,7 @@ body {
   color: #777;
   line-height: 1.4;
 }
-/* ================= PROFILE ================= */
+
 
 .profile-wrapper {
   position: relative;
@@ -1252,7 +1248,7 @@ body {
 .logout-button:hover {
   background: #f7f7f8;
 }
-/* ================= RESPONSIVE DESIGN ================= */
+
 
 @media (max-width: 900px) {
 
@@ -1409,7 +1405,6 @@ body {
   }
 }
 
-/* ================= PROJECT FORM ================= */
 
 .project-form-overlay {
   position: fixed;
@@ -1479,4 +1474,264 @@ body {
 .project-form textarea {
   height: 100px;
   resize: vertical;
+}
+
+
+.login-page {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f7f7f8;
+
+  padding: 20px;
+}
+
+.login-card {
+  width: 420px;
+  max-width: 100%;
+
+  background: white;
+
+  border: 1px solid #e5e5e5;
+  border-radius: 16px;
+
+  padding: 40px;
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+.login-logo {
+  font-size: 22px;
+  font-weight: 700;
+
+  text-align: center;
+
+  margin-bottom: 30px;
+}
+
+.login-card h1 {
+  font-size: 28px;
+  text-align: center;
+
+  margin-bottom: 8px;
+}
+
+.login-subtitle {
+  text-align: center;
+
+  color: #777;
+
+  font-size: 14px;
+
+  margin-bottom: 30px;
+}
+
+.login-form label {
+  display: block;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  margin-bottom: 7px;
+  margin-top: 18px;
+}
+
+.login-form input[type="email"],
+.login-form input[type="password"] {
+  width: 100%;
+
+  padding: 12px 13px;
+
+  border: 1px solid #ddd;
+  border-radius: 8px;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  outline: none;
+}
+
+.login-form input[type="email"]:focus,
+.login-form input[type="password"]:focus {
+  border-color: #999;
+}
+
+.login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin: 18px 0 25px;
+}
+
+.remember-me {
+  display: flex !important;
+  align-items: center;
+
+  gap: 7px;
+
+  margin: 0 !important;
+
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  color: #666;
+}
+
+.remember-me input {
+  cursor: pointer;
+}
+
+.forgot-password {
+  border: none;
+  background: none;
+
+  color: #555;
+
+  font-size: 12px;
+
+  cursor: pointer;
+}
+
+.forgot-password:hover {
+  color: #111;
+}
+
+.login-button {
+  width: 100%;
+
+  border: none;
+  border-radius: 8px;
+
+  padding: 12px;
+
+  background: #222;
+  color: white;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.login-button:hover {
+  opacity: 0.85;
+}
+
+.signup-text {
+  text-align: center;
+
+  margin-top: 25px;
+
+  font-size: 13px;
+  color: #777;
+}
+
+.signup-button {
+  border: none;
+  background: none;
+
+  margin-left: 5px;
+
+  color: #222;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.signup-button:hover {
+  text-decoration: underline;
+}
+.password-input-wrapper {
+  position: relative;
+  width: 100%;
+  height: 40px;
+}
+
+.password-input-wrapper input {
+  width: 100%;
+  height: 100%;
+  padding: 11px 65px 11px 13px !important;
+
+  border: 1px solid #ddd;
+  border-radius: 8px;
+
+  font-family: inherit;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  border: none;
+  background: none;
+
+  color: #555;
+  font-size: 12px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.password-toggle:hover {
+  color: #111;
+}
+.forgot-password-overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.35);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 2000;
+}
+
+.forgot-password-card {
+  position: relative;
+
+  width: 400px;
+  max-width: calc(100% - 30px);
+
+  background: white;
+
+  border-radius: 14px;
+
+  padding: 30px;
+
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+.forgot-password-card h2 {
+  margin-bottom: 10px;
+}
+
+.forgot-password-card p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.forgot-password-card input {
+  width: 100%;
+
+  padding: 11px 12px;
+
+  border: 1px solid #ddd;
+  border-radius: 8px;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  margin-bottom: 15px;
 }

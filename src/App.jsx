@@ -1,6 +1,8 @@
 import { useState } from "react";
 import "./App.css";
 function App() {
+
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [activePage, setActivePage] = useState("Dashboard");
   const [selectedProject, setSelectedProject] = useState(null);
   const [taskFilter, setTaskFilter] = useState("All");
@@ -14,6 +16,9 @@ function App() {
   const [showNotifications, setShowNotifications] = useState(false);
   const [showProfile, setShowProfile] = useState(false);
   const [showProjectForm, setShowProjectForm] = useState(false);
+  const [showPassword, setShowPassword] = useState(false);
+  const [showForgotPassword, setShowForgotPassword] = useState(false);
+
   const [newProject, setNewProject] = useState({
   name: "",
   description: "",
@@ -185,6 +190,127 @@ const [newNote, setNewNote] = useState({
     ],
   },
 ]);
+if (!isLoggedIn) {
+  return (
+    <div className="login-page">
+
+      <div className="login-card">
+
+        <div className="login-logo">
+          BORDIO
+        </div>
+
+        <h1>Welcome back</h1>
+
+        <p className="login-subtitle">
+          Sign in to continue to your workspace.
+        </p>
+
+        <form
+          className="login-form"
+          onSubmit={(e) => {
+            e.preventDefault();
+            setIsLoggedIn(true);
+          }}
+        >
+
+          <label>Email</label>
+
+          <input
+            type="email"
+            placeholder="Enter your email"
+            required
+          />
+
+          <label>Password</label>
+
+          <div className="password-input-wrapper">
+  <input
+    type={showPassword ? "text" : "password"}
+    placeholder="Enter your password"
+    required
+  />
+
+  <button
+    type="button"
+    className="password-toggle"
+    onClick={() => setShowPassword(!showPassword)}
+  >
+    {showPassword ? "Hide" : "Show"}
+  </button>
+</div>
+          <div className="login-options">
+
+            <label className="remember-me">
+              <input type="checkbox" />
+              Remember me
+            </label>
+
+            <button
+  type="button"
+  className="forgot-password"
+  onClick={() => setShowForgotPassword(true)}
+>
+  Forgot password?
+</button>
+
+          </div>
+
+          <button
+            type="submit"
+            className="login-button"
+          >
+            Log In
+          </button>
+
+        </form>
+
+        <p className="signup-text">
+          Don't have an account?
+          <button className="signup-button">
+            Sign up
+          </button>
+        </p>
+
+      </div>
+      {showForgotPassword && (
+  <div className="forgot-password-overlay">
+    <div className="forgot-password-card">
+
+      <button
+        className="close-button"
+        onClick={() => setShowForgotPassword(false)}
+      >
+        ×
+      </button>
+
+      <h2>Reset your password</h2>
+
+      <p>
+        Enter your email address and we'll send you
+        instructions to reset your password.
+      </p>
+
+      <input
+        type="email"
+        placeholder="Enter your email"
+        required
+      />
+
+      <button
+        className="login-button"
+        onClick={() => setShowForgotPassword(false)}
+      >
+        Send Reset Link
+      </button>
+
+    </div>
+  </div>
+)}
+
+    </div>
+  );
+}
   return (
     <div className="app">
       <header className="navbar">
